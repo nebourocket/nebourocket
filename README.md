@@ -12,13 +12,3 @@
 <p align="center">
   🌐 <a href="https://nebourocket.github.io/">Profile Site</a> — about me, my work, and selected writing (EN / 日本語)
 </p>
-
-<p align="center">
-  🧩 <a href="https://github.com/nebourocket/powerpoint_viewer_extension">PowerPoint Viewer</a> ·
-  <a href="https://github.com/nebourocket/kindle-highlights">Kindle Highlights</a> ·
-  <a href="https://github.com/nebourocket/character-counter">Character Counter</a><br />
-  🧠 <a href="https://github.com/nebourocket/lluminai">lluminai</a> ·
-  <a href="https://github.com/nebourocket/python_llm">python_llm</a> ·
-  <a href="https://github.com/nebourocket/bayesian-deeplearning">bayesian-deeplearning</a><br />
-  ✍️ <a href="https://zenn.dev/p/lluminai_tech">Lluminai on Zenn</a>
-</p>
