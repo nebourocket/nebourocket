@@ -10,5 +10,5 @@
 </p>
 
 <p align="center">
-  🌐 <a href="https://nebourocket.github.io/">Profile Site</a> — about me, my work, and selected writing (EN / 日本語)
+  🌐 <a href="https://nebourocket.is-a.dev/">Profile Site</a> — about me, my work, and selected writing (EN / 日本語)
 </p>
